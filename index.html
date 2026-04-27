@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tausif Mahmud | Portfolio</title>
+
+    <!-- tailwind cdn -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- google font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* smooth scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* skill bar animation */
+        .skill-bar {
+            transition: width 1s ease-in-out;
+        }
+
+        /* active nav link */
+        .nav-link:hover {
+            color: #6366f1;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-gray-800">
+
+    <!-- navbar -->
+    <nav class="fixed top-0 left-0 right-0 bg-white border-b border-gray-100 z-50">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="#home" class="text-xl font-bold text-indigo-600">&lt;Tausif /&gt;</a>
+
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#home" class="nav-link text-sm text-gray-600 hover:text-indigo-600">Home</a>
+                <a href="#about" class="nav-link text-sm text-gray-600 hover:text-indigo-600">About</a>
+                <a href="#skills" class="nav-link text-sm text-gray-600 hover:text-indigo-600">Skills</a>
+                <a href="#projects" class="nav-link text-sm text-gray-600 hover:text-indigo-600">Projects</a>
+                <a href="#contact" class="nav-link text-sm text-gray-600 hover:text-indigo-600">Contact</a>
+            </div>
+
+            <!-- mobile menu button - just for show -->
+            <button class="md:hidden text-gray-600 text-xl" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- mobile menu -->
+        <div class="md:hidden hidden bg-white border-t border-gray-100 px-6 py-4" id="mobileMenu">
+            <div class="flex flex-col gap-4">
+                <a href="#home" class="text-sm text-gray-600 hover:text-indigo-600">Home</a>
+                <a href="#about" class="text-sm text-gray-600 hover:text-indigo-600">About</a>
+                <a href="#skills" class="text-sm text-gray-600 hover:text-indigo-600">Skills</a>
+                <a href="#projects" class="text-sm text-gray-600 hover:text-indigo-600">Projects</a>
+                <a href="#contact" class="text-sm text-gray-600 hover:text-indigo-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- hero section -->
+    <section id="home" class="min-h-screen flex items-center pt-16 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-6 py-20 flex flex-col md:flex-row items-center gap-12">
+
+            <!-- text side -->
+            <div class="flex-1">
+                <p class="text-indigo-600 text-sm font-medium mb-3">Hello, I'm</p>
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4 leading-tight">
+                    Tausif Mahmud
+                </h1>
+                <p class="text-xl text-gray-500 mb-6">Web Developer & CS Student</p>
+                <p class="text-gray-600 leading-relaxed mb-8 max-w-md">
+                    I'm a Computer Science student from Chittagong, Bangladesh. I enjoy building things for the web and
+                    learning new technologies along the way.
+                </p>
+
+                <div class="flex flex-wrap gap-3">
+                    <a href="#projects"
+                        class="bg-indigo-600 text-white px-6 py-3 rounded-lg text-sm font-medium hover:bg-indigo-700">
+                        View My Work
+                    </a>
+                    <a href="#contact"
+                        class="border border-indigo-600 text-indigo-600 px-6 py-3 rounded-lg text-sm font-medium hover:bg-indigo-50">
+                        Contact Me
+                    </a>
+                </div>
+
+                <!-- social links -->
+                <div class="flex gap-5 mt-10">
+                    <a href="#" title="GitHub" class="text-gray-400 hover:text-gray-700 text-xl">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="#" title="LinkedIn" class="text-gray-400 hover:text-indigo-600 text-xl">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                    <a href="#" title="Facebook" class="text-gray-400 hover:text-blue-600 text-xl">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                    <a href="mailto:tausif@email.com" title="Email" class="text-gray-400 hover:text-red-500 text-xl">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- photo side -->
+            <div class="flex-shrink-0">
+                <div class="w-64 h-64 rounded-full bg-indigo-100 border-4 border-indigo-200 flex items-center justify-center overflow-hidden">
+                    <!-- replace with your actual photo: <img src="photo.jpg" alt="Tousif" class="w-full h-full object-cover"> -->
+                    <div class="text-center text-indigo-400">
+                        <i class="fa-solid fa-user text-6xl mb-2"></i>
+                        <p class="text-sm">Your Photo</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- about section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-6">
+
+            <div class="mb-10">
+                <h2 class="text-3xl font-bold text-gray-900">About Me</h2>
+                <div class="w-12 h-1 bg-indigo-600 mt-2"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <div>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        I'm currently studying Computer Science and Engineering. I have a strong interest in frontend
+                        development and enjoy turning design ideas into real, working websites.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Apart from coding, I like learning about UI/UX design and exploring how websites can be made
+                        more user-friendly. I'm always looking for new things to build and learn.
+                    </p>
+
+                    <!-- info grid -->
+                    <div class="grid grid-cols-2 gap-4 text-sm">
+                        <div>
+                            <p class="text-gray-400 mb-1">Name</p>
+                            <p class="font-medium text-gray-800">Tausif Mahmud</p>
+                        </div>
+                        <div>
+                            <p class="text-gray-400 mb-1">Location</p>
+                            <p class="font-medium text-gray-800">Chittagong, Bangladesh</p>
+                        </div>
+                        <div>
+                            <p class="text-gray-400 mb-1">Study</p>
+                            <p class="font-medium text-gray-800">BSc in CSE &mdash; 3rd Year</p>
+                        </div>
+                        <div>
+                            <p class="text-gray-400 mb-1">Availability</p>
+                            <p class="font-medium text-green-600">Open to Work</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- quick facts -->
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-gray-50 border border-gray-100 rounded-lg p-5 text-center">
+                        <p class="text-3xl font-bold text-indigo-600">5+</p>
+                        <p class="text-sm text-gray-500 mt-1">Projects Done</p>
+                    </div>
+                    <div class="bg-gray-50 border border-gray-100 rounded-lg p-5 text-center">
+                        <p class="text-3xl font-bold text-indigo-600">2+</p>
+                        <p class="text-sm text-gray-500 mt-1">Years Learning</p>
+                    </div>
+                    <div class="bg-gray-50 border border-gray-100 rounded-lg p-5 text-center">
+                        <p class="text-3xl font-bold text-indigo-600">3</p>
+                        <p class="text-sm text-gray-500 mt-1">Languages Known</p>
+                    </div>
+                    <div class="bg-gray-50 border border-gray-100 rounded-lg p-5 text-center">
+                        <p class="text-3xl font-bold text-indigo-600">100%</p>
+                        <p class="text-sm text-gray-500 mt-1">Dedicated</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- skills section -->
+    <section id="skills" class="py-20 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-6">
+
+            <div class="mb-10">
+                <h2 class="text-3xl font-bold text-gray-900">Skills</h2>
+                <div class="w-12 h-1 bg-indigo-600 mt-2"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10">
+
+                <!-- technical skills with bars -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-6">Technical Skills</h3>
+
+                    <div class="mb-5">
+                        <div class="flex justify-between text-sm mb-1">
+                            <span class="text-gray-700">HTML & CSS</span>
+                            <span class="text-gray-400">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-indigo-600 h-2 rounded-full skill-bar" style="width: 85%"></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-5">
+                        <div class="flex justify-between text-sm mb-1">
+                            <span class="text-gray-700">JavaScript</span>
+                            <span class="text-gray-400">65%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-indigo-600 h-2 rounded-full skill-bar" style="width: 65%"></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-5">
+                        <div class="flex justify-between text-sm mb-1">
+                            <span class="text-gray-700">Python</span>
+                            <span class="text-gray-400">70%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-indigo-600 h-2 rounded-full skill-bar" style="width: 70%"></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-5">
+                        <div class="flex justify-between text-sm mb-1">
+                            <span class="text-gray-700">Tailwind CSS</span>
+                            <span class="text-gray-400">75%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-indigo-600 h-2 rounded-full skill-bar" style="width: 75%"></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-5">
+                        <div class="flex justify-between text-sm mb-1">
+                            <span class="text-gray-700">C Programming</span>
+                            <span class="text-gray-400">60%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-indigo-600 h-2 rounded-full skill-bar" style="width: 60%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- tools & other stuff -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-6">Tools & Others</h3>
+
+                    <div class="flex flex-wrap gap-3">
+                        <span class="bg-white border border-gray-200 text-gray-700 text-sm px-4 py-2 rounded-lg">
+                            <i class="fa-brands fa-git-alt text-orange-500 mr-2"></i>Git
+                        </span>
+                        <span class="bg-white border border-gray-200 text-gray-700 text-sm px-4 py-2 rounded-lg">
+                            <i class="fa-brands fa-github text-gray-800 mr-2"></i>GitHub
+                        </span>
+                        <span class="bg-white border border-gray-200 text-gray-700 text-sm px-4 py-2 rounded-lg">
+                            <i class="fa-solid fa-code text-blue-500 mr-2"></i>VS Code
+                        </span>
+                        <span class="bg-white border border-gray-200 text-gray-700 text-sm px-4 py-2 rounded-lg">
+                            <i class="fa-brands fa-figma text-pink-500 mr-2"></i>Figma
+                        </span>
+                        <span class="bg-white border border-gray-200 text-gray-700 text-sm px-4 py-2 rounded-lg">
+                            <i class="fa-brands fa-bootstrap text-purple-500 mr-2"></i>Bootstrap
+                        </span>
+                        <span class="bg-white border border-gray-200 text-gray-700 text-sm px-4 py-2 rounded-lg">
+                            <i class="fa-brands fa-react text-cyan-500 mr-2"></i>React (learning)
+                        </span>
+                        <span class="bg-white border border-gray-200 text-gray-700 text-sm px-4 py-2 rounded-lg">
+                            <i class="fa-solid fa-database text-green-500 mr-2"></i>MySQL
+                        </span>
+                        <span class="bg-white border border-gray-200 text-gray-700 text-sm px-4 py-2 rounded-lg">
+                            <i class="fa-brands fa-chrome text-yellow-500 mr-2"></i>Chrome DevTools
+                        </span>
+                    </div>
+
+                    <!-- education card -->
+                    <div class="mt-8 bg-white border border-gray-200 rounded-lg p-5">
+                        <h4 class="text-sm font-semibold text-gray-500 uppercase tracking-wide mb-4">Education</h4>
+                        <div class="flex items-start gap-3">
+                            <div class="mt-1 text-indigo-600">
+                                <i class="fa-solid fa-graduation-cap text-lg"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-gray-800">BSc in Computer Science & Engineering</p>
+                                <p class="text-sm text-gray-500 mt-1">International Islamic University Chittagong</p>
+                                <p class="text-sm text-gray-400 mt-1">2023 &ndash; Present &nbsp;&middot;&nbsp; 3rd Year</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- projects section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-6">
+
+            <div class="mb-10">
+                <h2 class="text-3xl font-bold text-gray-900">Projects</h2>
+                <div class="w-12 h-1 bg-indigo-600 mt-2"></div>
+                <p class="text-gray-500 mt-3 text-sm">Some things I've built for class and personal practice</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- project 1 - the perfume shop -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-md transition-shadow duration-200">
+                    <div class="h-1.5 bg-indigo-500"></div>
+                    <div class="p-5">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-xs bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded">HTML</span>
+                            <span class="text-xs bg-gray-100 text-gray-600 px-2 py-0.5 rounded">CSS</span>
+                        </div>
+                        <h3 class="font-semibold text-gray-900 mb-2">Essence Perfume Shop</h3>
+                        <p class="text-sm text-gray-500 mb-4">An e-commerce website for selling perfumes. Built as a class project using HTML and CSS.</p>
+                        <div class="flex gap-3">
+                            <a href="index.html" class="text-sm text-indigo-600 hover:underline">
+                                <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>Live
+                            </a>
+                            <a href="#" class="text-sm text-gray-500 hover:text-gray-700">
+                                <i class="fa-brands fa-github mr-1"></i>Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- project 2 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-md transition-shadow duration-200">
+                    <div class="h-1.5 bg-green-500"></div>
+                    <div class="p-5">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-xs bg-yellow-100 text-yellow-700 px-2 py-0.5 rounded">JavaScript</span>
+                            <span class="text-xs bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded">HTML</span>
+                        </div>
+                        <h3 class="font-semibold text-gray-900 mb-2">Calculator App</h3>
+                        <p class="text-sm text-gray-500 mb-4">A simple calculator built with HTML, CSS and JavaScript. Supports basic arithmetic operations.</p>
+                        <div class="flex gap-3">
+                            <a href="#" class="text-sm text-indigo-600 hover:underline">
+                                <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>Live
+                            </a>
+                            <a href="#" class="text-sm text-gray-500 hover:text-gray-700">
+                                <i class="fa-brands fa-github mr-1"></i>Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- project 3 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-md transition-shadow duration-200">
+                    <div class="h-1.5 bg-orange-400"></div>
+                    <div class="p-5">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-xs bg-yellow-100 text-yellow-700 px-2 py-0.5 rounded">JavaScript</span>
+                            <span class="text-xs bg-gray-100 text-gray-600 px-2 py-0.5 rounded">CSS</span>
+                        </div>
+                        <h3 class="font-semibold text-gray-900 mb-2">To-Do List App</h3>
+                        <p class="text-sm text-gray-500 mb-4">A to-do list where you can add, check off, and delete tasks. Uses local storage to save data.</p>
+                        <div class="flex gap-3">
+                            <a href="#" class="text-sm text-indigo-600 hover:underline">
+                                <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>Live
+                            </a>
+                            <a href="#" class="text-sm text-gray-500 hover:text-gray-700">
+                                <i class="fa-brands fa-github mr-1"></i>Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- project 4 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-md transition-shadow duration-200">
+                    <div class="h-1.5 bg-pink-500"></div>
+                    <div class="p-5">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-xs bg-yellow-100 text-yellow-700 px-2 py-0.5 rounded">JavaScript</span>
+                            <span class="text-xs bg-blue-100 text-blue-700 px-2 py-0.5 rounded">API</span>
+                        </div>
+                        <h3 class="font-semibold text-gray-900 mb-2">Weather App</h3>
+                        <p class="text-sm text-gray-500 mb-4">Shows real-time weather by city name using a free weather API. Shows temperature and conditions.</p>
+                        <div class="flex gap-3">
+                            <a href="#" class="text-sm text-indigo-600 hover:underline">
+                                <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>Live
+                            </a>
+                            <a href="#" class="text-sm text-gray-500 hover:text-gray-700">
+                                <i class="fa-brands fa-github mr-1"></i>Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- project 5 -->
+                <div class="border border-gray-200 rounded-lg overflow-hidden hover:shadow-md transition-shadow duration-200">
+                    <div class="h-1.5 bg-purple-500"></div>
+                    <div class="p-5">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-xs bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded">HTML</span>
+                            <span class="text-xs bg-sky-100 text-sky-700 px-2 py-0.5 rounded">Tailwind</span>
+                        </div>
+                        <h3 class="font-semibold text-gray-900 mb-2">Portfolio Website</h3>
+                        <p class="text-sm text-gray-500 mb-4">This portfolio! Built with HTML and Tailwind CSS. Shows my projects, skills, and contact info.</p>
+                        <div class="flex gap-3">
+                            <a href="#" class="text-sm text-indigo-600 hover:underline">
+                                <i class="fa-solid fa-arrow-up-right-from-square mr-1"></i>Live
+                            </a>
+                            <a href="#" class="text-sm text-gray-500 hover:text-gray-700">
+                                <i class="fa-brands fa-github mr-1"></i>Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- project 6 - coming soon style -->
+                <div class="border border-dashed border-gray-300 rounded-lg overflow-hidden h-full">
+                    <div class="h-full flex flex-col items-center justify-center p-8 text-center text-gray-400 min-h-56">
+                        <i class="fa-solid fa-plus text-3xl mb-3"></i>
+                        <p class="text-sm">More coming soon...</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- contact section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-6">
+
+            <div class="mb-10">
+                <h2 class="text-3xl font-bold text-gray-900">Contact</h2>
+                <div class="w-12 h-1 bg-indigo-600 mt-2"></div>
+                <p class="text-gray-500 mt-3 text-sm">Feel free to reach out for project collaborations or just a chat</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+
+                <!-- contact info -->
+                <div>
+                    <p class="text-gray-600 leading-relaxed mb-8">
+                        I'm currently open to internship opportunities and freelance projects. If you have something in
+                        mind or just want to say hi, feel free to send a message!
+                    </p>
+
+                    <div class="space-y-5">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center text-indigo-600">
+                                <i class="fa-solid fa-envelope text-sm"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-400 mb-0.5">Email</p>
+                                <p class="text-gray-700 text-sm">tausif@email.com</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center text-indigo-600">
+                                <i class="fa-solid fa-phone text-sm"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-400 mb-0.5">Phone</p>
+                                <p class="text-gray-700 text-sm">+8801234567890</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center text-indigo-600">
+                                <i class="fa-solid fa-location-dot text-sm"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-gray-400 mb-0.5">Location</p>
+                                <p class="text-gray-700 text-sm">Chittagong, Bangladesh</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- socials -->
+                    <div class="flex gap-4 mt-8">
+                        <a href="#" title="GitHub"
+                            class="w-10 h-10 border border-gray-200 rounded-lg flex items-center justify-center text-gray-500 hover:border-indigo-600 hover:text-indigo-600">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="#" title="LinkedIn"
+                            class="w-10 h-10 border border-gray-200 rounded-lg flex items-center justify-center text-gray-500 hover:border-indigo-600 hover:text-indigo-600">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" title="Facebook"
+                            class="w-10 h-10 border border-gray-200 rounded-lg flex items-center justify-center text-gray-500 hover:border-indigo-600 hover:text-indigo-600">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- contact form -->
+                <form id="contactForm">
+                    <div class="mb-4">
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Your Name</label>
+                        <input type="text" id="name" placeholder="John Doe"
+                            class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm text-gray-700 focus:outline-none focus:border-indigo-500">
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="cemail" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="cemail" placeholder="john@example.com"
+                            class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm text-gray-700 focus:outline-none focus:border-indigo-500">
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="msg" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                        <textarea id="msg" rows="5" placeholder="Write your message here..."
+                            class="w-full border border-gray-200 rounded-lg px-4 py-3 text-sm text-gray-700 focus:outline-none focus:border-indigo-500 resize-none"></textarea>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full bg-indigo-600 text-white py-3 rounded-lg text-sm font-medium hover:bg-indigo-700">
+                        Send Message <i class="fa-solid fa-paper-plane ml-2"></i>
+                    </button>
+
+                    <p id="formMsg" class="text-green-600 text-sm text-center mt-3 hidden">
+                        <i class="fa-solid fa-check mr-1"></i> Message sent! I'll get back to you soon.
+                    </p>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8">
+        <div class="max-w-5xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <p class="text-sm">&copy; 2026 Tausif Mahmud. All rights reserved.</p>
+            <div class="flex gap-5 text-sm">
+                <a href="#home" class="hover:text-white">Home</a>
+                <a href="#projects" class="hover:text-white">Projects</a>
+                <a href="#contact" class="hover:text-white">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // mobile menu toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuBtn.addEventListener('click', function () {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // close mobile menu when a link is clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', function () {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // contact form fake submit
+        const contactForm = document.getElementById('contactForm');
+        const formMsg = document.getElementById('formMsg');
+
+        contactForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            formMsg.classList.remove('hidden');
+            contactForm.reset();
+            setTimeout(() => {
+                formMsg.classList.add('hidden');
+            }, 4000);
+        });
+    </script>
+
+</body>
+
+</html>
